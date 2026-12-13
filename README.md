@@ -3,7 +3,7 @@
 > Full-stack e-commerce storefront built with Next.js 16, React 19, and Stripe.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Live Demo](https://img.shields.io/badge/demo-live-blue)](https://e-commerce-nextjs16.vercel.app)
+[![Live Demo](https://img.shields.io/badge/demo-live-blue)](https://storefront-ec.vercel.app/)
 
 ![StoreFront Thumbnail](public/e-commerce-thumbnail.png)
 
