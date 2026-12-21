@@ -13,6 +13,8 @@
 
 A production-ready storefront covering the full e-commerce loop — product browsing, cart management, and Stripe Checkout — with sub-100ms catalog pages via server-side `use cache` and zero client JS on the product grid. Guest and authenticated checkout are both supported.
 
+For a walkthrough of the rendering, inventory and payment verification decisions, see the [StoreFront engineering case study](https://lazarkapsarov.vercel.app/case-studies/storefront?utm_source=github&utm_medium=referral&utm_campaign=portfolio_authority&utm_content=storefront_readme).
+
 ---
 
 ## Technical Highlights
@@ -262,4 +264,4 @@ Page (SC)
 
 ---
 
-\_Built by [Lazar Kapsarov](https://lazarkapsarov.com)
+_Built by [Lazar Kapsarov](https://lazarkapsarov.vercel.app/)_
